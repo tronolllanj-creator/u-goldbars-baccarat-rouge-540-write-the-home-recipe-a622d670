@@ -15,7 +15,7 @@ MATERIALS:
 PROCESS:
 1. Pipette Ambroxan, ambergris, fir, cedar, and jasmine into a glass beaker.
 2. Add saffron tincture. Swirl gently until fully dissolved.
-3. Pour in perfumer's alcohol, then distilled water. Stir for 2 mins.
+3. Pour in perfumer's alcohol and distilled water, then blend on medium speed until the liquid becomes fully homogenous and clear. Stir for 2 mins.
 4. Seal the bottle tightly and macerate in a cool, dark place for 21 days, swirling gently once a week. Chill thoroughly and filter if needed.
 
 SAFETY:
